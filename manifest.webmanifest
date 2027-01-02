@@ -1,0 +1,41 @@
+{
+  "name": "쉴날 — 교대 근무 휴무표",
+  "short_name": "쉴날",
+  "description": "교대 근무 휴무표와 긴급 휴무 교체 — 휴대폰 앱 · PC 전산프로그램(ERP) 화면 자동 전환",
+  "lang": "ko",
+  "dir": "ltr",
+  "id": "./index.html",
+  "start_url": "./index.html?tab=calendar",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F8FAFC",
+  "theme_color": "#0F172A",
+  "categories": [
+    "productivity",
+    "business"
+  ],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "display_override": [
+    "standalone"
+  ]
+}
